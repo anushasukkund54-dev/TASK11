@@ -1,0 +1,93 @@
+{
+  "existing_files": [
+    {
+      "name": "Report.txt",
+      "content": "Science report v1"
+    },
+    {
+      "name": "Report (1).txt",
+      "content": "Science report v2"
+    },
+    {
+      "name": "todo.brf",
+      "content": " ???? "
+    }
+  ],
+  "downloads": [
+    {
+      "id": 1,
+      "name": "Report.txt",
+      "content": "Science report v1"
+    },
+    {
+      "id": 2,
+      "name": "Report.txt",
+      "content": "Science report v3"
+    },
+    {
+      "id": 3,
+      "name": "report.TXT",
+      "content": "Science report v2"
+    },
+    {
+      "id": 4,
+      "name": "  maths/homework.txt ",
+      "content": "2 + 2 = 4"
+    },
+    {
+      "id": 5,
+      "name": "",
+      "content": "untitled note"
+    },
+    {
+      "id": 6,
+      "name": "   ",
+      "content": "another untitled note"
+    },
+    {
+      "id": 7,
+      "name": "backup.tar.gz",
+      "content": "backup A"
+    },
+    {
+      "id": 8,
+      "name": "backup.tar.gz",
+      "content": "backup B"
+    },
+    {
+      "id": 9,
+      "name": ".notes",
+      "content": "hidden x"
+    },
+    {
+      "id": 10,
+      "name": ".notes",
+      "content": "hidden y"
+    },
+    {
+      "id": 11,
+      "name": "todo.brf",
+      "content": " ???? "
+    },
+    {
+      "id": 12,
+      "name": "line\tbreak\nname.txt",
+      "content": "control characters"
+    },
+    {
+      "id": 13,
+      "name": "Class 8 Science chapter 4 notes on light reflection refraction and the human eye with diagrams described in words.txt",
+      "content": "long name"
+    },
+    {
+      "id": 14,
+      "name": "Report.txt",
+      "content": "Science report v3"
+    },
+    {
+      "id": 15,
+      "name": "notes/../../etc/passwd.txt",
+      "content": "not a path"
+    }
+  ]
+}
